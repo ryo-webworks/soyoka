@@ -1,0 +1,38 @@
+/*
+Theme Name: SOYOKA
+Template: twentytwentyfive
+Description: 架空のパーソナルジム「ソヨカ」の見本サイト用の子テーマ（ポートフォリオ用）
+Version: 0.1.0
+Text Domain: soyoka
+*/
+
+/* 日本語の見出しを、言葉の切れ目で改行する */
+h1, h2, h3, .wp-block-heading { word-break: auto-phrase; }
+body { line-break: strict; }
+
+/* 角を丸めたカード */
+.soyoka-card { border-radius: 16px; }
+.soyoka-note { font-size: 0.85rem; opacity: 0.85; }
+
+/* ヘッダーの店名を明朝体に */
+.wp-block-site-title { font-family: var(--wp--preset--font-family--mincho); letter-spacing: 0.15em; font-weight: 500; }
+/* トップページ：本文の上の余白をなくす */
+.home main > .wp-block-post-content { margin-block-start: 0; }
+
+/* お問い合わせフォーム（見本・送信されない） */
+.soyoka-form input, .soyoka-form textarea { width: 100%; max-width: 32rem; padding: 0.7em 0.9em; border: 1px solid #C9D3C6; border-radius: 10px; background: #fff; font: inherit; }
+.soyoka-form label { font-size: 0.95rem; }
+.soyoka-sent { color: var(--wp--preset--color--accent-3); }
+.soyoka-form input, .soyoka-form textarea { box-sizing: border-box; }
+/* 各ページのタイトルを、スマホで大きくなりすぎないように */
+.wp-block-post-title { font-size: clamp(1.8rem, 6vw, 2.8rem) !important; }
+
+/* トップのお知らせ一覧：日付とタイトルを1行ずつ、線で区切る */
+.soyoka-news .wp-block-latest-posts { padding: 0; }
+.soyoka-news .wp-block-latest-posts li { display: flex; flex-direction: column-reverse; gap: 0.2em; padding: 1em 0; border-bottom: 1px solid #DCE5D8; }
+.soyoka-news .wp-block-latest-posts__post-date { font-size: 0.85rem; color: var(--wp--preset--color--accent-4); }
+
+/* Contact Form 7 の入力欄も同じ見た目に */
+.wpcf7 input[type="text"], .wpcf7 input[type="email"], .wpcf7 textarea { box-sizing: border-box; width: 100%; max-width: 32rem; padding: 0.7em 0.9em; border: 1px solid #C9D3C6; border-radius: 10px; background: #fff; font: inherit; }
+.wpcf7 input[type="submit"] { border: 0; border-radius: 999px; padding: 0.9em 2em; background: var(--wp--preset--color--accent-2); color: #fff; font: inherit; cursor: pointer; }
+.wpcf7 input[type="submit"]:hover { background: var(--wp--preset--color--accent-3); }
