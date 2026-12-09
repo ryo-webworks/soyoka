@@ -36,3 +36,10 @@ body { line-break: strict; }
 .wpcf7 input[type="text"], .wpcf7 input[type="email"], .wpcf7 textarea { box-sizing: border-box; width: 100%; max-width: 32rem; padding: 0.7em 0.9em; border: 1px solid #C9D3C6; border-radius: 10px; background: #fff; font: inherit; }
 .wpcf7 input[type="submit"] { border: 0; border-radius: 999px; padding: 0.9em 2em; background: var(--wp--preset--color--accent-2); color: #fff; font: inherit; cursor: pointer; }
 .wpcf7 input[type="submit"]:hover { background: var(--wp--preset--color--accent-3); }
+
+/* ヘッダー：店名を1行に。タブレット幅（600〜899px）でもメニューを「＝」にまとめる */
+.wp-block-site-title { white-space: nowrap; }
+@media (min-width: 600px) and (max-width: 899px) {
+	.wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+	.wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
+}
